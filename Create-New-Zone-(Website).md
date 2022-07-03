@@ -95,5 +95,4 @@ Success message would look like this:
 }
 ```
 
-> **Note**
 > The 'zone_id' is the most important part. You want to save that in your database somewhere as you will need it to do other CRUD operations.
