@@ -50,7 +50,7 @@ $d1 = $cdn->Account($account_key)->AddBlockedIP($zoneid,$blocked_ip);
 ```
 
 ## Remove Blocked IP
-``php
+```php
 $blocked_ip = '153.208.102.234';
 $d1 = $cdn->Account($account_key)->RemoveBlockedIP($zoneid,$blocked_ip);
 ```
